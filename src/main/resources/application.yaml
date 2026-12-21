@@ -35,3 +35,6 @@ oauth:
       token-uri: https://oauth2.googleapis.com/token
       user-info-uri: https://openidconnect.googleapis.com/v1/userinfo
       scope: openid email profile
+
+app:
+  front-url: ${FRONT_URL:http://localhost:3000}
