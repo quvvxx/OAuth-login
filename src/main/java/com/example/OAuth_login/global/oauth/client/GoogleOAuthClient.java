@@ -1,6 +1,7 @@
-package com.example.OAuth_login.global.oauth;
+package com.example.OAuth_login.global.oauth.client;
 
 import com.example.OAuth_login.domain.user.enums.Provider;
+import com.example.OAuth_login.global.oauth.OAuthProperties;
 import com.example.OAuth_login.global.oauth.dto.OAuthTokenResponse;
 import org.springframework.http.HttpHeaders;
 import org.springframework.http.MediaType;
@@ -10,7 +11,7 @@ import org.springframework.util.MultiValueMap;
 import org.springframework.web.client.RestClient;
 
 @Component
-public class GoogleOAuthClient implements OAuthClient{
+public class GoogleOAuthClient implements OAuthClient {
 
     private final OAuthProperties.ProviderSettings settings;
     private final RestClient restClient;
