@@ -1,7 +1,7 @@
 package com.example.OAuth_login.domain.auth.redis;
 
 import com.example.OAuth_login.domain.user.enums.Provider;
-import com.example.OAuth_login.domain.user.enums.SignupInfo;
+import com.example.OAuth_login.domain.auth.dto.SignupInfo;
 import com.example.OAuth_login.global.security.hash.Sha256Hasher;
 import com.example.OAuth_login.global.security.random.RandomTokenGenerator;
 import lombok.RequiredArgsConstructor;

@@ -1,6 +1,6 @@
 package com.example.OAuth_login.domain.auth.service;
 
-import com.example.OAuth_login.domain.auth.dto.TokenResponse;
+import com.example.OAuth_login.domain.auth.dto.response.TokenResponse;
 import com.example.OAuth_login.domain.auth.redis.RefreshTokenStore;
 import com.example.OAuth_login.global.security.jwt.JwtProvider;
 import com.example.OAuth_login.global.security.random.RandomTokenGenerator;

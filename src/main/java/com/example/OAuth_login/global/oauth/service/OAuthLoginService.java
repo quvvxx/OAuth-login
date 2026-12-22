@@ -6,7 +6,7 @@ import com.example.OAuth_login.domain.auth.redis.SignupTokenStore;
 import com.example.OAuth_login.domain.auth.service.TokenIssueService;
 import com.example.OAuth_login.domain.user.entity.SocialAccount;
 import com.example.OAuth_login.domain.user.enums.Provider;
-import com.example.OAuth_login.domain.user.enums.SignupInfo;
+import com.example.OAuth_login.domain.auth.dto.SignupInfo;
 import com.example.OAuth_login.domain.user.repository.SocialAccountRepository;
 import com.example.OAuth_login.global.exception.BusinessException;
 import com.example.OAuth_login.global.exception.ErrorCode;

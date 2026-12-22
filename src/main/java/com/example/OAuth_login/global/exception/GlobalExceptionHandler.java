@@ -2,7 +2,7 @@ package com.example.OAuth_login.global.exception;
 
 import com.example.OAuth_login.global.AppProperties;
 import com.example.OAuth_login.global.response.RedirectResponse;
-import com.example.OAuth_login.global.security.cookie.OAuthCookieManager;
+import com.example.OAuth_login.global.security.cookie.CookieManager;
 import lombok.RequiredArgsConstructor;
 import lombok.extern.slf4j.Slf4j;
 import org.springframework.http.ResponseEntity;
@@ -22,7 +22,7 @@ import java.util.Optional;
 public class GlobalExceptionHandler {
 
     private final AppProperties appProperties;
-    private final OAuthCookieManager oAuthCookieManager;
+    private final CookieManager cookieManager;
 
     @ExceptionHandler(BusinessException.class)
     public ResponseEntity<?> handleBusinessException(BusinessException e) {
@@ -69,8 +69,8 @@ public class GlobalExceptionHandler {
 
         return RedirectResponse.to(
                 location,
-                oAuthCookieManager.delete(OAuthCookieManager.STATE),
-                oAuthCookieManager.delete(OAuthCookieManager.VERIFIER)
+                cookieManager.deleteOauthState(),
+                cookieManager.deleteOauthVerifier()
         );
     }
 }

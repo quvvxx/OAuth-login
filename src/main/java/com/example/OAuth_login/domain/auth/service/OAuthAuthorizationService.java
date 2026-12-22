@@ -1,6 +1,6 @@
 package com.example.OAuth_login.domain.auth.service;
 
-import com.example.OAuth_login.domain.auth.dto.AuthorizationRequest;
+import com.example.OAuth_login.domain.auth.dto.request.AuthorizationRequest;
 import com.example.OAuth_login.domain.user.enums.Provider;
 import com.example.OAuth_login.global.oauth.OAuthProperties;
 import com.example.OAuth_login.global.security.hash.Sha256Hasher;
