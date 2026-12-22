@@ -1,4 +1,4 @@
-package com.example.OAuth_login.domain.auth.dto;
+package com.example.OAuth_login.domain.auth.dto.request;
 
 import java.net.URI;
 
